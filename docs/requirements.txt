@@ -1,0 +1,7 @@
+# Packages required to build the documentation
+sphinx
+sphinx_book_theme>=1.1
+sphinx_tabs
+sphinx_copybutton
+sphinx_design
+sphinxcontrib-mermaid
